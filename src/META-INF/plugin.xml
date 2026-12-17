@@ -1,0 +1,39 @@
+<idea-plugin>
+  <id>studio.nightglass.themes</id>
+  <name>Nightglass Themes</name>
+  <version>1.6.1</version>
+  <vendor>Nightglass</vendor>
+  <description><![CDATA[
+<p>Nightglass brings the colors of neon signs, winter forests and city lights to your editor. Seven near-black themes let vivid syntax stand out against deep, quiet backgrounds. Three light themes carry the same bold accents into daylight. Italic keywords and comments help you scan the code.</p>
+<h4>Dark themes</h4>
+<ul>
+<li><b>Blacklight</b> — Hot pink, acid green and cyan glow against black like fluorescent ink under a UV lamp.</li>
+<li><b>Garnet</b> — A deep wine background sets off orchid pink and icy blue like light passing through red glass.</li>
+<li><b>Rowan</b> — Coral berries and soft green leaves bring a rowan tree’s autumn colors to a slate background.</li>
+<li><b>Salvia</b> — Violet blooms and lime shoots stand out against the deep green of sage leaves.</li>
+<li><b>Solstice</b> — Holly red, fir green and candlelight gold recall a winter forest at dusk.</li>
+<li><b>Vesper</b> — The first stars of evening inspired this mix of near-black violet, mint and vivid pink.</li>
+<li><b>Voltage</b> — Electric pink and cyan cut through deep cobalt like neon reflected in a rain-soaked street.</li>
+</ul>
+<h4>Light themes</h4>
+<ul>
+<li><b>Daybreak</b> — Bright berry, blue and tangerine capture the first streaks of color in a clear morning sky.</li>
+<li><b>Riptide</b> — Cobalt and hibiscus pink meet on a cool white background inspired by breaking waves.</li>
+<li><b>Sundial</b> — Vermilion and indigo fall across warm ivory like sharp shadows on sunlit sandstone.</li>
+</ul>
+]]></description>
+  <idea-version since-build="231" />
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="c04d9f34-c3b3-5b50-8b4b-12865b37ed50" path="/themes/Blacklight.theme.json" />
+    <themeProvider id="2253401b-0fbc-5a19-95ad-f7227c4e2167" path="/themes/Voltage.theme.json" />
+    <themeProvider id="dcd20729-0561-5388-a9ad-9108f8574a62" path="/themes/Rowan.theme.json" />
+    <themeProvider id="b2a459ba-58e9-55be-a5e8-36e11fd63dc0" path="/themes/Salvia.theme.json" />
+    <themeProvider id="fe1b372c-053a-5d87-a63d-14e60891469a" path="/themes/Solstice.theme.json" />
+    <themeProvider id="aef68d8a-7640-5d60-8964-18f974ea2483" path="/themes/Garnet.theme.json" />
+    <themeProvider id="23d513d8-681a-50a0-9b35-2dcd8c461eac" path="/themes/Vesper.theme.json" />
+    <themeProvider id="bb303e4f-6753-5763-9493-3d11a05c43dc" path="/themes/Sundial.theme.json" />
+    <themeProvider id="69ffa659-d160-563d-913d-57f1650ae08f" path="/themes/Riptide.theme.json" />
+    <themeProvider id="a9601b58-5700-5582-b16b-0069f971f359" path="/themes/Daybreak.theme.json" />
+  </extensions>
+</idea-plugin>

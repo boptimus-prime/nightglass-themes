@@ -1,0 +1,5 @@
+*.png binary
+*.svg text eol=lf
+*.xml text eol=lf
+*.json text eol=lf
+*.py text eol=lf
